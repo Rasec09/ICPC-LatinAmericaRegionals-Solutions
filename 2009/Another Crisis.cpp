@@ -1,6 +1,6 @@
 /*
 * Test: https://judge.beecrowd.com/en/problems/view/1418
-* Topic: graph, dfs
+* Topic: tree, dfs
 */
 #include <bits/stdc++.h>
 using namespace std;
