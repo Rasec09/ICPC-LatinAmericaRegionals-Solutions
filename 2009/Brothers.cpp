@@ -1,6 +1,6 @@
 /*  
-* Tested: https://judge.beecrowd.com/en/problems/view/1376
-* Topics: ad-hoc
+* Test: https://judge.beecrowd.com/en/problems/view/1376
+* Topic: ad-hoc
 * Simulate the proccess as described
 */
 #include <bits/stdc++.h>
