@@ -1,6 +1,6 @@
 /*
-* Tested: https://judge.beecrowd.com/en/problems/view/1392
-* Topics: binary search
+* Test: https://judge.beecrowd.com/en/problems/view/1392
+* Topic: binary search
 * Define function f and g then find first W wicht f(W) >= A
 * g(a) = f(a) - f(W - a) find fisrt a wicht g(a) >= B
 * answer is f(W - a).
