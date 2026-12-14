@@ -1,3 +1,8 @@
+/*
+* Test: https://judge.beecrowd.com/en/problems/view/1377
+* Topic: string, suffix array
+* Count unique substrings that appears at least twice
+*/
 #include <bits/stdc++.h>
 using namespace std;
 #define optimizar_io ios_base::sync_with_stdio(false);cin.tie(0);
