@@ -21,18 +21,16 @@ int32_t main() {
 
 	while (cin >> n, n) {
 		for (int i = 0; i < n; i++) cin >> points[i].x >> points[i].y;
-		vector<map<ll,int>> mp(n);
+		ll triangles = 0;
 		for (int i = 0; i < n; i++) {
+			map<ll,int> mp;
 			for (int j = 0; j < n; j++) {
 				ll dx = points[i].x - points[j].x;
 				ll dy = points[i].y - points[j].y;
 				ll dist = dx * dx + dy * dy;
-				mp[i][dist]++;
+				mp[dist]++;
 			}
-		}
-		ll triangles = 0;
-		for (int i = 0; i < n; i++) {
-			for (auto &[d, c] : mp[i]) {
+			for (auto &[d, c] : mp) {
 				triangles += 1LL * c * (c - 1) / 2;
 			}
 		}
