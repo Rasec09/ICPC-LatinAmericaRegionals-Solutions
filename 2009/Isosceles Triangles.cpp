@@ -1,3 +1,8 @@
+/*
+* Test: https://judge.beecrowd.com/en/problems/view/1378
+* Topic: data structures, hash table
+* Precompute every pair of distances and look up the third one.  
+*/
 #include <bits/stdc++.h>
 using namespace std;
 #define optimizar_io ios_base::sync_with_stdio(false);cin.tie(0);
