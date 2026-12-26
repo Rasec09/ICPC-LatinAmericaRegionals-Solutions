@@ -32,15 +32,11 @@ int32_t main() {
 		}
 		ll triangles = 0;
 		for (int i = 0; i < n; i++) {
-			for (int j = 0; j < n; j++) {
-				ll dx = points[i].x - points[j].x;
-				ll dy = points[i].y - points[j].y;
-				ll dist = dx * dx + dy * dy;
-				if (mp[i].count(dist))
-					triangles += mp[i][dist] - 1;
+			for (auto &[d, c] : mp[i]) {
+				triangles += 1LL * c * (c - 1) / 2;
 			}
 		}
-		cout << triangles / 2 << '\n';
+		cout << triangles << '\n';
 	}
 	return 0;
 }
